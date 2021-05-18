@@ -1,4 +1,4 @@
-# thrifTEE's MVP List
+MVP List
 _thrifTEE_, a ThredUp clone, is an e-commerce website for buying partially used clothing.
 
 ## 1. New Account Creation
