@@ -1,4 +1,4 @@
 # Welcome to the Thriftee wiki!
 
-## [Feature List]()
+## [Feature List](https://github.com/vmeduri1/Thriftee/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP.
