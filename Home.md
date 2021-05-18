@@ -3,5 +3,5 @@
 ## [Feature List](https://github.com/vmeduri1/Thriftee/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP.
 
-## [Database Schema](https://github.com/vmeduri1/Thriftee/wiki/Feature-List/Database-Schema)
+## [Database Schema](https://github.com/vmeduri1/Thriftee/wiki/Database-Schema)
 Schema of the PostgreSQL database.
