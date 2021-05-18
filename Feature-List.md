@@ -2,20 +2,20 @@
 
 _thrifTEE_, a ThredUp clone, is an e-commerce website for buying partially used clothing.
 
-## 1. New Account Creation
+### 1. New Account Creation
 
-## 2. Hosting on Heroku / Cloudinary / AWS
+### 2. Hosting on Heroku / Cloudinary / AWS
 
-## 3. Add to Cart
+### 3. Add to Cart
 
-## 4. View Cart
+### 4. View Cart
 
-## 5. Proceed to "Checkout"
+### 5. Proceed to "Checkout"
 
-## 6. Likes / Wish List
+### 6. Likes / Wish List
 
 
 # Bonus MVP
 
-## Upload Item/s
-## Selling Item/s
+### Upload Item/s
+### Selling Item/s
