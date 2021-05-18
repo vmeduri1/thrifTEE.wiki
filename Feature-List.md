@@ -1,6 +1,6 @@
 # MVP List
 
-_thrifTEE_, a ThredUp clone, is an e-commerce website for buying partially used clothing.
+_thrifTEE_, a [ThredUp](https://www.thredup.com/) clone, is an e-commerce website for buying partially used clothing.
 
 #### 1. New Account Creation
 
