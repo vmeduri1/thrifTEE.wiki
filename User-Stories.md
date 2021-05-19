@@ -87,6 +87,6 @@ nat: being logged in isn't shouldn't be required to purchase
 
 
 ## Add to wishlist
-- As a logged in user, I want the ability to add a specific piece of apparel into my wishlist
-  - When I'm on any product page:
-    - I can click on the button to add an item to a wishlist
+* As a logged in user, I want the ability to add a specific piece of apparel into my wishlist
+  * When I'm on any product page:
+    * I can click on the button to add an item to a wishlist
