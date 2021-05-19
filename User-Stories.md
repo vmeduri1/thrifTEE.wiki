@@ -54,7 +54,9 @@
 ## View checkout
 - As a logged in _or_ unregistered user, I want the ability to view items in my bag
   - When I'm on the `/checkout` page:
-    - I can view the contents of the cart showing item name, price, quantity, size, the color (#not sure if required), sub total, total (#shipping cost)?
+    - I can view the contents of the cart showing item name, price, quantity, size, the color, sub total, total
+nat: subtotal + shipping cost = total?, pretty sure we can drop color since all unique items and no choice. 
+
 
 ## Removing Items
 - As a logged in _or_ unregistered user, I want the ability to remove a(n) item(s) in my bag
@@ -68,9 +70,10 @@
     - I can use the + button to add a given item if I choose, and as long as there is another item available
 
 ## Checkout and pay
-- As a logged in user, I want the ability to checkout my current bag and pay #being logged in isnt' required to purchase
+- As a logged in user, I want the ability to checkout my current bag and pay
  - When I'm on the `/checkout` page:
   - I can click the checkout button to finalize my order by proceeding to the payment and shipping forms
+nat: being logged in isn't shouldn't be required to purchase
 
 
 # Wishlist
