@@ -35,7 +35,7 @@
 
 # Product Listing
 
-### View items for sale
+## View items for sale
 -  As a logged in _or_ unregistered user, I want the ability to view items for sale on the website
   - When I'm on the `/` page:
     - I can browse and click on the different categories to view the category and the items on that page
@@ -51,18 +51,18 @@
 
 # Shopping Cart
 
-### View checkout
+## View checkout
 - As a logged in _or_ unregistered user, I want the ability to view items in my bag
   - When I'm on the `/checkout` page:
     - I can view the content of the cart, that contains the item name, the price the quantity, the size, the color, sub total, total
 
-### Removing Items
+## Removing Items
 - As a logged in _or_ unregistered user, I want the ability to remove a(n) item(s) in my bag
   - When I'm on the `/checkout` page:
     - I can use the - button to remove a given item if I choose
 
 
-### Adding a greater quantity of an item
+## Adding a greater quantity of an item
 - As a logged in _or_ unregistered user, I want the ability to update a quantity of an item in my current bag
   - When I'm on the `/checkout` page:
     - I can use the + button to remove a given item if I choose, and as long as there is another item available
@@ -71,13 +71,13 @@
 
 # Wishlist
 
-### View wishlist
+## View wishlist
 - As a logged in user, I want the ability to view my wishlist by clicking on the wishlist button
   - When I'm on the `/wishlist` page:
     - I can click on my items that are listed to view their own product page
 
 
-### Add to wishlist
+## Add to wishlist
 - As a logged in user, I want the ability to add a specific piece of apparel into my wishlist
   - When I'm on any product page:
     - I can click on the button to add an item to a wishlist
