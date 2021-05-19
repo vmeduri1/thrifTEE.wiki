@@ -29,7 +29,7 @@
 ## Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
    * While on any page of the site:
-      * I can log out of my account and be redirected to a page displaying recent reviews. ##Reviews?
+      * I can log out of my account and be redirected to the homepage `/`. ##Reviews?   JC: fixed, is this ok ? 
           * So that I can easily log out to keep my information secure.
 
 
@@ -38,14 +38,14 @@
 ## View items for sale
 -  As a logged in _or_ unregistered user, I want the ability to view items for sale on the website
   - When I'm on the `/` page:
-    - I can browse and click on the different categories to view the category and the items on that page
+    - I can browse and click on the different categories to view the category and the items on that page.
 
 
 # Searching for a(n) item(s)
 -  As a logged in _or_ unregistered user, I want the ability to look for a specific / type / category of apparel
   - When I'm on any page:
-    - I can use the nav bar or search bar to find a particular item
-      - When using the search bar I will be sent to a search page
+    - I can use the nav bar or search bar to find a particular item.
+      - When using the search bar I will be sent to a search page.
 
 
 
