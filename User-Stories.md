@@ -62,7 +62,7 @@
     * I can view the contents of the cart showing item name, price, quantity, size, the color, sub total, total (inc'd shipping)
 
 
-## Removing Items
+## Removing Items (updating)
 * As a logged in _or_ unregistered user, I want the ability to remove a(n) item(s) in my cart
   * When I'm on the `/checkout` page:
     * I can use the - button to remove a given item if I choose
