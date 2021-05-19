@@ -49,7 +49,7 @@
 
 
 
-# Checkout Bag
+# Checkout
 
 ## View checkout
 - As a logged in _or_ unregistered user, I want the ability to view items in my bag
@@ -62,7 +62,7 @@
     - I can use the - button to remove a given item if I choose
 
 
-## Adding a greater quantity of an item
+## Adding or updating Items
 - As a logged in _or_ unregistered user, I want the ability to update a quantity of an item in my current bag
   - When I'm on the `/checkout` page:
     - I can use the + button to remove a given item if I choose, and as long as there is another item available
