@@ -31,3 +31,21 @@
    * While on any page of the site:
       * I can log out of my account and be redirected to a page displaying recent reviews.
           * So that I can easily log out to keep my information secure.
+
+## Shopping Cart
+
+### View checkout
+- As a logged in _or_ logged out user, I want to be able to view items in my bag
+  - When I'm on the `/checkout` page:
+    - I can view the content of the cart, that contains the item name, the price the quantity, the size, the color, sub total, total
+
+### Removing Items
+- As a logged in _or_ logged out user, I want to be able to remove a(n) item(s) in my bag
+  - When I'm on the `/checkout` page:
+    - I can use the - button to remove a given item if I choose
+
+
+### Adding a greater quantity of an item
+- As a logged in _or_ logged out user, I want to be able to update a quantity of an item in my current bag
+  - When I'm on the `/checkout` page:
+    - I can use the + button to remove a given item if I choose, and as long as there is another item available
