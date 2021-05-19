@@ -35,19 +35,22 @@
 
 # Shopping Cart
 
+# Shopping Cart
+
 ### View checkout
-- As a logged in _or_ unregistered user, I want to be able to view items in my bag
+- As a logged in _or_ unregistered user, I want the ability to view items in my bag
   - When I'm on the `/checkout` page:
     - I can view the content of the cart, that contains the item name, the price the quantity, the size, the color, sub total, total
 
 ### Removing Items
-- As a logged in _or_ unregistered user, I want to be able to remove a(n) item(s) in my bag
+- As a logged in _or_ unregistered user, I want the ability to remove a(n) item(s) in my bag
   - When I'm on the `/checkout` page:
     - I can use the - button to remove a given item if I choose
 
 
 ### Adding a greater quantity of an item
-- As a logged in _or_ unregistered user, I want to be able to update a quantity of an item in my current bag
+- As a logged in _or_ unregistered user, I want the ability to update a quantity of an item in my current bag
   - When I'm on the `/checkout` page:
     - I can use the + button to remove a given item if I choose, and as long as there is another item available
+
 
