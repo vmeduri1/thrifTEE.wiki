@@ -49,7 +49,7 @@
 
 
 
-# Shopping Cart
+# Checkout Bag
 
 ## View checkout
 - As a logged in _or_ unregistered user, I want the ability to view items in my bag
@@ -67,6 +67,10 @@
   - When I'm on the `/checkout` page:
     - I can use the + button to remove a given item if I choose, and as long as there is another item available
 
+## Checkout and pay
+- As a logged in user, I want the ability to checkout my current bag and pay
+ - When I'm on the `/checkout` page:
+  - I can click the checkout button to finalize my order by proceeding to the payment and shipping forms
 
 
 # Wishlist
