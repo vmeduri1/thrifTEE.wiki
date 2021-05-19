@@ -21,7 +21,7 @@
          * So that I can try again without needing to refill forms I entered valid data into.
 
 ## Demo User
-* As an unregistered user, I would like easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
+* As an unregistered user, I would like a clear and easy to find button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
    * When I'm on either the `/sign-up` or `/login` page:
       * I can click on a Demo User button to log me in and allow me access as a normal user.
          * So that I can test the site's features and functionality without needing to stop and enter credentials.
