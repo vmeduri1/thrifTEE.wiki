@@ -32,7 +32,8 @@
       * I can log out of my account and be redirected to a page displaying recent reviews.
           * So that I can easily log out to keep my information secure.
 
-## Shopping Cart
+
+# Shopping Cart
 
 ### View checkout
 - As a logged in _or_ logged out user, I want to be able to view items in my bag
