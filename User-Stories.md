@@ -33,7 +33,21 @@
           * So that I can easily log out to keep my information secure.
 
 
-# Shopping Cart
+# Product Listing
+
+### View items for sale
+-  As a logged in _or_ unregistered user, I want the ability to view items for sale on the website
+  - When I'm on the `/` page:
+    - I can browse and click on the different categories to view the category and the items on that page
+
+
+# Searching for a(n) item(s)
+-  As a logged in _or_ unregistered user, I want the ability to look for a specific / type / category of apparel
+  - When I'm on any page:
+    - I can use the nav bar or search bar to find a particular item
+      - When using the search bar I will be sent to a search page
+
+
 
 # Shopping Cart
 
@@ -54,3 +68,16 @@
     - I can use the + button to remove a given item if I choose, and as long as there is another item available
 
 
+
+# Wishlist
+
+### View wishlist
+- As a logged in user, I want the ability to view my wishlist by clicking on the wishlist button
+  - When I'm on the `/wishlist` page:
+    - I can click on my items that are listed to view their own product page
+
+
+### Add to wishlist
+- As a logged in user, I want the ability to add a specific piece of apparel into my wishlist
+  - When I'm on any product page:
+    - I can click on the button to add an item to a wishlist
