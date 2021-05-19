@@ -74,6 +74,7 @@ nat: subtotal + shipping cost = total?, pretty sure we can drop color since all 
 - As a logged in user, I want the ability to checkout my current bag and pay
  - When I'm on the `/checkout` page:
   - I can click the checkout button to finalize my order by proceeding to the payment and shipping forms
+
 nat: being logged in isn't shouldn't be required to purchase
 
 
