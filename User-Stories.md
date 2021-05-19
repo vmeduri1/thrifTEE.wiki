@@ -55,6 +55,7 @@
 - As a logged in _or_ unregistered user, I want the ability to view items in my bag
   - When I'm on the `/checkout` page:
     - I can view the contents of the cart showing item name, price, quantity, size, the color, sub total, total
+
 nat: subtotal + shipping cost = total?, pretty sure we can drop color since all unique items and no choice. 
 
 
