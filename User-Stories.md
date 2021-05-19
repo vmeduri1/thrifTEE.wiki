@@ -45,7 +45,7 @@
 *  As a logged in _or_ unregistered user, I want the ability to look for a specific / type / category of apparel
   * When I'm on any page:
     * I can use the nav bar or search bar to find a particular item.
-      * When using the search bar I will be sent to a search page.
+      * When using the search bar I will be sent to a search page with results.
 
 
 
