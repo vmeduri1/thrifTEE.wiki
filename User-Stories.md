@@ -36,44 +36,44 @@
 # Product Listing
 
 ## View items for sale
--  As a logged in _or_ unregistered user, I want the ability to view items for sale on the website
-  - When I'm on the `/` page:
-    - I can browse and click on the different categories to view the category and the items on that page.
+*  As a logged in _or_ unregistered user, I want the ability to view items for sale on the website
+  * When I'm on the `/` page:
+    * I can browse and click on the different categories to view the category and the items on that page.
 
 
 # Searching for a(n) item(s)
--  As a logged in _or_ unregistered user, I want the ability to look for a specific / type / category of apparel
-  - When I'm on any page:
-    - I can use the nav bar or search bar to find a particular item.
-      - When using the search bar I will be sent to a search page.
+*  As a logged in _or_ unregistered user, I want the ability to look for a specific / type / category of apparel
+  * When I'm on any page:
+    * I can use the nav bar or search bar to find a particular item.
+      * When using the search bar I will be sent to a search page.
 
 
 
 # Checkout
 
 ## View checkout
-- As a logged in _or_ unregistered user, I want the ability to view items in my bag
-  - When I'm on the `/checkout` page:
-    - I can view the contents of the cart showing item name, price, quantity, size, the color, sub total, total
+* As a logged in _or_ unregistered user, I want the ability to view items in my bag
+  * When I'm on the `/checkout` page:
+    * I can view the contents of the cart showing item name, price, quantity, size, the color, sub total, total
 
 nat: subtotal + shipping cost = total?, pretty sure we can drop color since all unique items and no choice. 
 
 
 ## Removing Items
-- As a logged in _or_ unregistered user, I want the ability to remove a(n) item(s) in my bag
-  - When I'm on the `/checkout` page:
-    - I can use the - button to remove a given item if I choose
+* As a logged in _or_ unregistered user, I want the ability to remove a(n) item(s) in my bag
+  * When I'm on the `/checkout` page:
+    * I can use the - button to remove a given item if I choose
 
 
 ## Adding or updating Items
-- As a logged in _or_ unregistered user, I want the ability to update a quantity of an item in my current bag
-  - When I'm on the `/checkout` page:
-    - I can use the + button to add a given item if I choose, and as long as there is another item available
+* As a logged in _or_ unregistered user, I want the ability to update a quantity of an item in my current bag
+  * When I'm on the `/checkout` page:
+    * I can use the + button to add a given item if I choose, and as long as there is another item available
 
 ## Checkout and pay
-- As a logged in user, I want the ability to checkout my current bag and pay
- - When I'm on the `/checkout` page:
-  - I can click the checkout button to finalize my order by proceeding to the payment and shipping forms
+* As a logged in user, I want the ability to checkout my current bag and pay
+ * When I'm on the `/checkout` page:
+  * I can click the checkout button to finalize my order by proceeding to the payment and shipping forms
 
 nat: being logged in isn't shouldn't be required to purchase
 
@@ -81,9 +81,9 @@ nat: being logged in isn't shouldn't be required to purchase
 # Wishlist
 
 ## View wishlist
-- As a logged in user, I want the ability to view my wishlist by clicking on the wishlist button
-  - When I'm on the `/wishlist` page:
-    - I can click on my items to view their own product page
+* As a logged in user, I want the ability to view my wishlist by clicking on the wishlist button
+  * When I'm on the `/wishlist` page:
+    * I can click on my items to view their own product page
 
 
 ## Add to wishlist
