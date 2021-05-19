@@ -47,29 +47,30 @@
     * I can use the nav bar or search bar to find a particular item.
       * When using the search bar I will be sent to a search page with results.
 
+## Adding an item(s) to the cart
+* As a logged in _or_ unregistered user, I want the ability to update a quantity of an item in my current cart
+  * When I'm on the `/checkout` page:
+    * I can use the + button to add a given item if I choose
+
 
 
 # Checkout
 
 ## View checkout
-* As a logged in _or_ unregistered user, I want the ability to view items in my bag
+* As a logged in _or_ unregistered user, I want the ability to view items in my cart
   * When I'm on the `/checkout` page:
     * I can view the contents of the cart showing item name, price, quantity, size, the color, sub total, total (inc'd shipping)
 
 
 ## Removing Items
-* As a logged in _or_ unregistered user, I want the ability to remove a(n) item(s) in my bag
+* As a logged in _or_ unregistered user, I want the ability to remove a(n) item(s) in my cart
   * When I'm on the `/checkout` page:
     * I can use the - button to remove a given item if I choose
 
 
-## Adding or updating Items
-* As a logged in _or_ unregistered user, I want the ability to update a quantity of an item in my current bag
-  * When I'm on the `/checkout` page:
-    * I can use the + button to add a given item if I choose, and as long as there is another item available
 
 ## Checkout and pay
-* As a logged in user, I want the ability to checkout my current bag and pay
+* As a logged in user, I want the ability to checkout my current cart and pay
  * When I'm on the `/checkout` page:
   * I can click the checkout button to finalize my order by proceeding to the payment and shipping forms
 
