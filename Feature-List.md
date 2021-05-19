@@ -34,3 +34,5 @@ _thrifTEE_, a [ThredUp](https://www.thredup.com/) clone, is an e-commerce websit
 * Users can upload apparel for consignment. 
 #### Selling Item/s
 * Store owners can review apparel and sell it.
+#### Search Feature
+* Users can search apparel.
