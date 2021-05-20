@@ -64,7 +64,7 @@
     * If I'm a signed in user that's not purchased something or guest user, I can fill in my information in a form that asks me my name, credit card info, shipping address, and billing address.
 
 ## Thank You Page 
-    * When I'm on the`/thank-you` page:
+    * When I'm on the `/thank-you` page:
        * Upon successful purchase, the user will be redirected to a confirmation page. "Thank you for purchasing." 
 
 ## Removing Items (updating)
@@ -79,18 +79,6 @@
 * As a logged in or Guest User, I want the ability to checkout my current cart and pay
  * When I'm on the `/checkout` page:
   * As a logged in user I can click checkout to pay which will 
-   # Guest User
-
-
-
-* As an unregistered user, I would like a clear and easy to find button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-   * When I'm on either the `/sign-up` or `/login` page:
-      * I can click on a Guest User button to log me in and allow me access as a normal user.
-         * So that I can test the site's features and functionality without needing to stop and enter credentials.
-  * I can click the checkout button to finalize my order by proceeding to the payment and shipping forms
-
-nat: being logged in isn't shouldn't be required to purchase
-
 
 # Wishlist
 
