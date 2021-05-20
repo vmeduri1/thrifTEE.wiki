@@ -1,4 +1,4 @@
-#Database Schema
+
 ![Database Schema](https://media.discordapp.net/attachments/844746106016890891/844749394439569459/thrifTEE_db_schema.JPG)
 
 ## `users`
