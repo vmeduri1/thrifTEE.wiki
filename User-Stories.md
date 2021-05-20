@@ -1,8 +1,8 @@
-# Users
+# Users (modal)
 
 ## Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-     * When I'm on the `/sign-up` page:
+     * When I'm on the sign-up modal:
          * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
           * I would like the website to log me in upon successful completion of the sign-up form.
             * So that I can seamlessly access the site's functionality.
@@ -12,19 +12,13 @@
 
 ## Log In
 * As a registered user, I want to be able to log in to the website via a log-in form.
-   * When I'm on the `/login` page:
+   * When I'm on the login modal:
       * I would like to be able to enter my email and password on a clearly laid out form.
       * I would like the website to log me in upon successful completion of the login form. 
          * So that I can seamlessly access the site's functionality.
    * When I enter invalid data on the log-in form:
       * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
          * So that I can try again without needing to refill forms I entered valid data into.
-
-## Guest User
-* As an unregistered user, I would like a clear and easy to find button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-   * When I'm on either the `/sign-up` or `/login` page:
-      * I can click on a Guest User button to log me in and allow me access as a normal user.
-         * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ## Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
@@ -72,18 +66,10 @@
   * When I'm on the `/checkout` page:
     * I can use the - button to remove a given item if I choose
 
-
-
-
-## Checkout and pay
-* As a logged in or Guest User, I want the ability to checkout my current cart and pay
- * When I'm on the `/checkout` page:
-  * As a logged in user I can click checkout to pay which will 
-
 # Wishlist
 
 ## View wishlist
-* As a logged in user, I want the ability to view my wishlist by clicking on the wishlist button
+* As a logged in user, I want the ability to view my wishlist by clicking on the heart button
   * When I'm on the `/wishlist` page:
     * I can click on my items to view their own product page
 
@@ -91,4 +77,4 @@
 ## Add to wishlist
 * As a logged in user, I want the ability to add a specific piece of apparel into my wishlist
   * When I'm on any product page:
-    * I can click on the button to add an item to a wishlist
+    * I can click on the heart button to add an item to my wishlist
