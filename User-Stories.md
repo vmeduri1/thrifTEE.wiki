@@ -41,7 +41,7 @@
     * I can use the nav bar or search bar to find a particular item.
       * When using the search bar I will be sent to a search page with results.
 
-## Adding an item(s) to the cart
+### Adding an item(s) to the cart
 * As a logged in _or_ unregistered user, I want the ability to update a quantity of an item in my current cart
   * When I'm on the `/checkout` page:
     * I can use the + button to add a given item if I choose
