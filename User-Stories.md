@@ -1,6 +1,6 @@
 # Users (modal)
 
-## Sign Up
+### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
      * When I'm on the sign-up modal:
          * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
@@ -10,7 +10,7 @@
       * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * I would like to attempt to sign up again without needing to refill the form fields I entered valid data into.
 
-## Log In
+### Log In
 * As a registered user, I want to be able to log in to the website via a log-in form.
    * When I'm on the login modal:
       * I would like to be able to enter my email and password on a clearly laid out form.
@@ -20,7 +20,7 @@
       * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
          * So that I can try again without needing to refill forms I entered valid data into.
 
-## Log Out
+### Log Out
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
    * While on any page of the site:
       * I can log out of my account and be redirected to the homepage `/`.
