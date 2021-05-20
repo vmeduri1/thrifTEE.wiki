@@ -1,4 +1,4 @@
-# Users (modal)
+# Users Modal
 
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
@@ -27,12 +27,14 @@
           * So that I can easily log out to keep my information secure.
 
 
+
 # Product Listing
 
 ### View items for sale
 *  As a logged in _or_ unregistered user, I want the ability to view items for sale on the website
   * When I'm on the `/` page:
     * I can browse and click on the different categories to view the category and the items on that page.
+
 
 
 # Searching for item/s
@@ -74,7 +76,6 @@
 * As a logged in user, I want the ability to view my wishlist by clicking on the heart button
   * When I'm on the `/wishlist` page:
     * I can click on my items to view their own product page
-
 
 ### Add to wishlist
 * As a logged in user, I want the ability to add a specific piece of apparel into my wishlist
