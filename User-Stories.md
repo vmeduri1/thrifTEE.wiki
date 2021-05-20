@@ -35,7 +35,7 @@
     * I can browse and click on the different categories to view the category and the items on that page.
 
 
-# Searching for a(n) item(s)
+# Searching for item/s
 *  As a logged in _or_ unregistered user, I want the ability to look for a specific / type / category of apparel
   * When I'm on any page:
     * I can use the nav bar or search bar to find a particular item.
