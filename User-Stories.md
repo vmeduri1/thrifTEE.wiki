@@ -29,7 +29,7 @@
 
 # Product Listing
 
-## View items for sale
+### View items for sale
 *  As a logged in _or_ unregistered user, I want the ability to view items for sale on the website
   * When I'm on the `/` page:
     * I can browse and click on the different categories to view the category and the items on that page.
@@ -50,31 +50,33 @@
 
 # Checkout
 
-## View checkout
+### View Checkout
 * As a logged in _or_ guest user, I want the ability to view items in my cart
   * When I'm on the `/checkout` page:
     * I can view the contents of the cart showing item name, price, quantity, size, the color, sub total, total (inc'd shipping)
     * If I'm a signed in user that's already purchased something, the form can pre-populate with their name, credit card info, billing address, and shipping address.
     * If I'm a signed in user that's not purchased something or guest user, I can fill in my information in a form that asks me my name, credit card info, shipping address, and billing address.
 
-## Thank You Page 
-* When I'm on the `/thank-you` page:
-  * Upon successful purchase, the user will be redirected to a confirmation page. "Thank you for purchasing." 
-
-## Removing Items (updating)
+### Removing/Updating Items 
 * As a logged in _or_ unregistered user, I want the ability to remove a(n) item(s) in my cart
   * When I'm on the `/checkout` page:
     * I can use the - button to remove a given item if I choose
 
+### Thank You Page 
+* When I'm on the `/thank-you` page:
+  * Upon successful purchase, the user will be redirected to a confirmation page. "Thank you for purchasing." 
+
+
+
 # Wishlist
 
-## View wishlist
+### View wishlist
 * As a logged in user, I want the ability to view my wishlist by clicking on the heart button
   * When I'm on the `/wishlist` page:
     * I can click on my items to view their own product page
 
 
-## Add to wishlist
+### Add to wishlist
 * As a logged in user, I want the ability to add a specific piece of apparel into my wishlist
   * When I'm on any product page:
     * I can click on the heart button to add an item to my wishlist
