@@ -64,8 +64,8 @@
     * If I'm a signed in user that's not purchased something or guest user, I can fill in my information in a form that asks me my name, credit card info, shipping address, and billing address.
 
 ## Thank You Page 
-    * When I'm on the `/thank-you` page:
-       * Upon successful purchase, the user will be redirected to a confirmation page. "Thank you for purchasing." 
+* When I'm on the `/thank-you` page:
+  * Upon successful purchase, the user will be redirected to a confirmation page. "Thank you for purchasing." 
 
 ## Removing Items (updating)
 * As a logged in _or_ unregistered user, I want the ability to remove a(n) item(s) in my cart
