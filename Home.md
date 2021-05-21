@@ -8,3 +8,6 @@ Schema of the PostgreSQL database.
 
 ## [User Stories](https://github.com/vmeduri1/Thriftee/wiki/User-Stories)
 List of user stories and their interaction with the site
+
+## [Front End Routes](https://github.com/vmeduri1/Thriftee/wiki/User-Stories)
+URL routes that the user can see
