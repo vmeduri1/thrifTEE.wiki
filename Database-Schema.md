@@ -1,5 +1,5 @@
 
-![Database Schema](https://media.discordapp.net/attachments/844746106016890891/844749394439569459/thrifTEE_db_schema.JPG)
+![Database Schema](https://media.discordapp.net/attachments/844746106016890891/845352696034492486/Screen_Shot_2021-05-21_at_12.28.12_PM.png)
 
 ## `users`
 | column name   | data type | details                   |
@@ -7,7 +7,13 @@
 | id            | int       | not null, primary key     |
 | fname         | string    |                           |
 | lname         | string    |                           |
+| cc_card_no    | int.      |                           |
+| cc_expir      | date      |                           |
 | email         | string    | not null                  |
+| address       | string    |                           |
+| zip_code      | int       |                           |
+| state         | string    |                           |
+| address       | string    |                           |
 | hashedPW      | string    |                           |
 | created_at    | timestamp |                           |
 
