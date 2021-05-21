@@ -15,15 +15,16 @@ This page displays the most recent apparel with their description, price, and im
 ## `/about`
 This page displays information about the creators, Vishaal, Natalie, Jonathan, and B. 
 
-## `/categories/tops`
+## `/tops`
+This page displays information for the "tops" category. Product details, pricing, wishlist icons, etc.
 
-## `/categories/bottoms`
+## `/bottoms`
 
-## `/categories/accessories`
+## `/accessories`
 
-## `/categories/shoes`
+## `/shoes`
 
-## `/products/:id`
+## `/tops/:id`
 This page displays the product, and information, clicked on by the user. It displays product information, as well as allows users to add the product to their cart.
 * `GET /products/:id`
 * `POST /products/:id` - don't think we need a post route
