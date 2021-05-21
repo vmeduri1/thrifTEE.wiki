@@ -1,16 +1,5 @@
-Remove everything between these two lines
-________________________________________
-
-
-____________________________________________
-
-Remove everything above because we use a modal and do not need seperate front end routes for user login, sign up or logout or guest
-
-
-
 ## `/`
 This page displays the most recent apparel with their description, price, and image, as well as a scrolling feature to unveil new apparel (infinite scrolling).
-* `GET /`
 
 ## `/about`
 This page displays information about the creators, Vishaal, Natalie, Jonathan, and B. 
