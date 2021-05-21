@@ -19,15 +19,18 @@ This page displays information about the creators, Vishaal, Natalie, Jonathan, a
 This page displays information for the "tops" category. Product details, pricing, wishlist icons, etc.
 
 ## `/bottoms`
+This page displays information for the "bottoms" category. Product details, pricing, wishlist icons, etc.
 
 ## `/accessories`
+This page displays information for the "accessories" category. Product details, pricing, wishlist icons, etc.
 
 ## `/shoes`
+This page displays information for the "shoes" category. Product details, pricing, wishlist icons, etc.
 
 ## `/tops/:id`
-This page displays the product, and information, clicked on by the user. It displays product information, as well as allows users to add the product to their cart.
-* `GET /products/:id`
-* `POST /products/:id` - don't think we need a post route
+This page displays the product, and information, clicked on by the user. It displays product information, as well as allows users to add the product to their cart, sets the quantity to zero ("Sold Out").
+* `GET /tops/:id`
+* `PUT /tops/:id`
 
 ## `/wishlist`
 This page displays all the products a customer has 'Hearted' and allows them to add these products to their cart with a '+' sign. The customer also has the option to delete products from their wishlist.
