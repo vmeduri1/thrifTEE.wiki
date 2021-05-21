@@ -11,3 +11,6 @@ List of user stories and their interaction with the site
 
 ## [Frontend Routes](https://github.com/vmeduri1/thrifTEE/wiki/Frontend-Routes)
 URL routes that the user can see
+
+## [Backend Routes](https://github.com/vmeduri1/thrifTEE/wiki/Backend-Routes)
+API routes that can access the backend to interact with the database
