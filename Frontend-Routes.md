@@ -1,20 +1,7 @@
 Remove everything between these two lines
 ________________________________________
 
-# User-facing routes
 
-* `GET /login` - remove ok?
-* `POST /login` -remove ok?
-* `POST /guest` -remove ok?
-
-## `/user/logout` -remove ok?
-* `POST /logout` -remove ok?
-
-## `/user/sign-up` -remove all of this ok?
-### Sign up page -remove ok?
-This page displays a sign up form. - remove ok?
-* `GET /sign-up`
-* `POST /sign-up`
 ____________________________________________
 
 Remove everything above because we use a modal and do not need seperate front end routes for user login, sign up or logout or guest
