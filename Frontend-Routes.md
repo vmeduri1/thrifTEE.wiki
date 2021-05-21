@@ -13,7 +13,7 @@ This page displays the most recent apparel with their description, price, and im
 * `GET /`
 
 ## `/about`
-This page displays information about the creators, me (Vishaal), Natalie, Jonathan, and B. 
+This page displays information about the creators, Vishaal, Natalie, Jonathan, and B. 
 
 ## `/categories/tops`
 
