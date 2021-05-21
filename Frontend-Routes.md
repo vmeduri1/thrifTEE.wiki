@@ -1,7 +1,10 @@
 # User-facing routes
-## `/user/login`
-### Log in Page
-This page displays a log in form.
+
+## Demo Login
+* `POST /demo-login`
+Dedicated route to login demo user as registered user
+
+
 * `GET /login`
 * `POST /login`
 * `POST /guest`
@@ -35,7 +38,7 @@ This page displays the product, and information, clicked on by the user. It disp
 * `GET /products/:id`
 * `POST /products/:id`
 
-## '/wishlist'
+## '/users/:id/wishlist'
 This page displays all the products a customer has 'Hearted' and allows them to add these products to their cart with a '+' sign. The customer also has the option to delete products from their wishlist.
 * `GET /wishlist`
 * `PATCH /wishlist`
