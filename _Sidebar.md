@@ -1,4 +1,5 @@
-Index
+Navigation
+- [Home](https://github.com/vmeduri1/thrifTEE/wiki)
 - [Feature List](https://github.com/vmeduri1/Thriftee/wiki/Feature-List)
 - [Database Schema](https://github.com/vmeduri1/Thriftee/wiki/Database-Schema)
 - [User Stories](https://github.com/vmeduri1/Thriftee/wiki/User-Stories)
