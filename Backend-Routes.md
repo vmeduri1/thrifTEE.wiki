@@ -1,36 +1,35 @@
-## Users
+# Users
+**url_prefix="/api/users"**
 
-#### `api/users`
- * POST- Create an user
+#### `/`
+- **POST** - Create an user
 
-#### `api/users/:id`
- * GET - user profile
- * PATCH - update user details
- * DELETE - deletes a user
+#### `/:id`
+- **GET - user profile
+- **PATCH** - update user details
+- **DELETE** - deletes a user
 
-#### `api/users/:id/wishlist`
- * GET - views users items in the wishlist
+#### `/:id/wishlist`
+- **GET** - views users items in the wishlist
 
-#### `api/users/:id/wishlist/:id`
- * DELETE - deletes a item in wishlist
+#### `/:id/wishlist/:id`
+- **DELETE** - deletes a item in wishlist
 
 
+## Session
+**url_prefix="/api/auth/"**
 
-## Login
+### Login
 #### `api/auth/login`
-* `POST /login` 
+- `POST "/login"` 
 
-
-
-## Logout
+### Logout
 #### `api/auth/logout`
-* `DELETE /login` 
+- `DELETE "/login"` 
 
-
-
-## Sign-up
+### Sign-up
 #### `api/auth/sign-up`
-* `POST /sign-up` 
+- `POST "/sign-up"` 
 
 ## Categories
 #### `api/products/categories/:name`
