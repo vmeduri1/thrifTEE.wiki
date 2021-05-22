@@ -1,24 +1,20 @@
 # Users
-**url_prefix="/api/users"**
+### `api/users`
+- **POST** - Creates a user
 
-#### `/`
-- **POST** - Create an user
+### `api/users/:id`
+- **GET** - Retrieves a user's profile
+- **PATCH** - Updates a user's profile details
+- **DELETE** - Deletes a user account
 
-#### `/:id`
-- **GET - user profile
-- **PATCH** - update user details
-- **DELETE** - deletes a user
+### `api/users/:id/wishlist`
+- **GET** - Retrieves all items in a user's wishlist 
 
-#### `/:id/wishlist`
-- **GET** - views users items in the wishlist
-
-#### `/:id/wishlist/:id`
-- **DELETE** - deletes a item in wishlist
+### `api/users/:id/wishlist/:id`
+- **DELETE** - Deletes an item in a user's wishlist
 
 
-## Session
-**url_prefix="/api/auth/"**
-
+# Session
 ### Login
 #### `api/auth/login`
 - `POST "/login"` 
@@ -31,17 +27,17 @@
 #### `api/auth/sign-up`
 - `POST "/sign-up"` 
 
-## Categories
+# Categories
 #### `api/products/categories/:name`
-* GET - to show the items within that category type
+- **GET** - Retrieves all items within a category
 
-## Products
+# Products
 #### `api/products/productId`
-* GET - to show the specific item
-* PATCH - to update the product regarding qty and picture update
-* DELETE - to delete the product if needed
+- **GET** - Retrieves a specific product
+- **PATCH** - Updates a product's details, such as quantity and picture
+- **DELETE** - Deletes a product
 
 ## Orders
 #### `api/users/:id/orders`
-* GET - to show the specific order
-* POST - to create a new order for a user
+- **GET** - Retrieves a user's orders
+- **POST** - Creates a new order for a user
