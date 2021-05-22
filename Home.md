@@ -1,4 +1,5 @@
-# Welcome to the Thriftee wiki!
+# Welcome to the thrifTEE wiki!
+_thrifTEE_, a [thredUP](https://www.thredup.com/) clone (also inspired by [Everlane](https://www.everlane.com/)), is an e-commerce application that rejects throwaway fashion culture and gives beautiful apparel a second lease of life!
 
 ## [Feature List](https://github.com/vmeduri1/Thriftee/wiki/Feature-List)
 List of features needed for the minimum viable product, MVP.
