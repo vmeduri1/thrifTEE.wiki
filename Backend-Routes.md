@@ -1,37 +1,42 @@
 ## Users
-* /users
+* api/users
  * POST- Create an user
 
-* /users/:id 
+* api/users/:id 
  * GET - user profile
  * PATCH - update user details
  * DELETE - deletes a user
 
-* /users/:id/wishlist
+* api/users/:id/wishlist
  * GET - views users items in the wishlist
 
-* /users/:id/wishlist/:id
+* api/users/:id/wishlist/:id
  * DELETE - deletes a item in wishlist
 
- 
-
-
-
-
-## Login 
-* `POST /demo-login`
-Dedicated route to login demo user as registered user
-* `POST /login` 
+## Login
+### api/auth/login
+* POST `/login` 
 
 ## Logout
-## `/logout` 
-* `DELETE /logout`
+### api/auth/logout
+* DELETE `/login` 
 
-### Sign up page -remove ok?
-This page displays a sign up form.
-## `/session/sign-up` 
-* `POST /sign-up`
 
-## `/wishlist`
+## Sign-up
+### api/auth/sign-up
+* POST`/sign-up` 
 
-## `/orders`
+## Categories
+### api/products/categories/:name
+* GET - to show the items within that category type
+
+## Products
+### api/products/productId
+* GET - to show the specific item
+* PATCH - to update the product regarding qty and picture update
+* DELETE - to delete the product if needed
+
+## Orders
+### api/users/:id/orders
+* GET - to show the specific order
+* POST - to create a new order for a user
