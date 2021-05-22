@@ -6,15 +6,11 @@ Navigation
 - [Frontend Routes](https://github.com/vmeduri1/thrifTEE/wiki/Frontend-Routes)
 - [Backend Routes](https://github.com/vmeduri1/thrifTEE/wiki/Backend-Routes)
 
-<details>
-<summary>Check out the developers behind this project!</summary>
-<br>
-  <ul>
-    <li><a href="https://github.com/vmeduri1">Vishaal Meduri</a></li>
-    <li><a href="https://github.com/natoh19">Natalie Oldroyd</a></li>
-    <li><a href="https://github.com/Jc-008">Jonathan Chan</a></li>
-    <li><a href="https://github.com/B-Salinas">Bianca "B" Salinas</a></li>
-  </ul>
-</details>
+Check out the developers behind this project!
+- [Vishaal Meduri](https://github.com/vmeduri1)
+- [Natalie Oldroyd](https://github.com/natoh19)
+- [Jonathan Chan](https://github.com/Jc-008)
+- [Bianca "B" Salinas](https://github.com/B-Salinas)
+
 
 
