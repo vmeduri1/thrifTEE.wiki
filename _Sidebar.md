@@ -8,7 +8,13 @@ Index
 <details>
 <summary>Check out the developers behind this project!</summary>
 <br>
-- [Vishaal Meduri](https://github.com/vmeduri1)
+  <ul>
+    <li><a href="https://github.com/vmeduri1">Vishaal Meduri</a></li>
+    <li></li>
+    <li></li>
+    <li></li>
+</ul>
+- []()
 - [Natalie Oldroyd](https://github.com/natoh19)
 - [Jonathan Chan](https://github.com/Jc-008/)
 - [Bianca "B" Salinas](https://github.com/B-Salinas)
