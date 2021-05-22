@@ -10,14 +10,10 @@ Index
 <br>
   <ul>
     <li><a href="https://github.com/vmeduri1">Vishaal Meduri</a></li>
-    <li></li>
-    <li></li>
-    <li></li>
-</ul>
-- []()
-- [Natalie Oldroyd](https://github.com/natoh19)
-- [Jonathan Chan](https://github.com/Jc-008/)
-- [Bianca "B" Salinas](https://github.com/B-Salinas)
+    <li><a href="https://github.com/natoh19">Natalie Oldroyd</a></li>
+    <li><a href="https://github.com/Jc-008">Jonathan Chan</a></li>
+    <li><a href="https://github.com/B-Salinas">Bianca "B" Salinas</a></li>
+  </ul>
 </details>
 
 
