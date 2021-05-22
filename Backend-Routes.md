@@ -17,15 +17,15 @@
 # Session
 ### Login
 #### `api/auth/login`
-- `POST "/login"` 
+- **POST** - Creates an existing user's session (`/login`)
 
 ### Logout
 #### `api/auth/logout`
-- `DELETE "/login"` 
+- **DELETE** - Deletes the current user's session (`/login`)
 
 ### Sign-up
 #### `api/auth/sign-up`
-- `POST "/sign-up"` 
+- **POST** - Creates a new user's session (`/sign-up`)
 
 # Categories
 #### `api/products/categories/:name`
