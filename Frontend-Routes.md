@@ -18,24 +18,17 @@ This page displays information for the "shoes" category. Product details, pricin
 
 ## `/tops/:id`
 This page displays the product, and information, clicked on by the user. It displays product information, as well as allows users to add the product to their cart, sets the quantity to zero ("Sold Out").
-* `GET /tops/:id`
-* `PUT /tops/:id`
 
 ## `/wishlist`
 This page displays all the products a customer has 'Hearted' and allows them to add these products to their cart with a '+' sign. The customer also has the option to delete products from their wishlist.
-* `GET /wishlist`
-* `PATCH /wishlist` - patch or put?
 
 ## `/checkout`
 This page displays the checkout page with the credit card information form, pre-populated if it's a returning customer, an empty form if it's a guest user or a first-time customer. The customer can finalize their purchase here after filling in the required information, and the page refreshes to "Successful!"
 This page also displays all the items in the cart that the customer has added from the homepage. The customer can see the quantity (1 or 0), name, and image of the product. They can also update it from 1 to 0, or vice-versa, in which case, the cart will update accordingly.
-* `GET /checkout`
-* `POST /checkout`
+
 
 ## `/thank-you`
 Upon a successful checkout the user will be redirected to a thank you page confirming their order and their order number generated in the database.
 
 ## `/profile/MyAccount`
 This page will display user's account details including email, password, name
-* `GET /profile/MyAccount`
-* `PUT /profile/MyAccount`
