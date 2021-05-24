@@ -32,8 +32,7 @@ This web app uses the following API routes to dynamically update the page to cre
 ### `api/users/:id/wishlist/:id`
 - **DELETE** - Deletes an item in a user's wishlist
 
-### `api/users/:id/orders/`
-- **GET** - Retrieves all of a single customer's orders
+
 
 
 # Products
