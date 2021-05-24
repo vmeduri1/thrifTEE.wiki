@@ -37,7 +37,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 # Products
 
-#### `api/products/productId`
+#### `api/products/:productId`
 - **GET** - Retrieves a specific product
 - **PATCH** - Updates a product's details, such as quantity and picture
 - **DELETE** - Deletes a product
